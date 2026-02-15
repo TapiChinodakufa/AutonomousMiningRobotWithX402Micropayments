@@ -1,0 +1,13 @@
+# .env - DO NOT COMMIT TO GITHUB!
+
+# Gemini API Configuration
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# X402 Payment Configuration (for Vultr server)
+PAYMENT_WALLET_ADDRESS=your_vultr_server_wallet_address
+PAYMENT_PRICE=1.00
+PAYMENT_NETWORK=base-sepolia
+
+# Robot Wallet Configuration (for simulation)
+ROBOT_PRIVATE_KEY=0x_your_robot_burner_wallet_private_key
+API_URL=http://your_vultr_ip:8000/analyze

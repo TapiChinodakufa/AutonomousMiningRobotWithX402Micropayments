@@ -1,0 +1,10 @@
+fastapi>=0.109.0
+uvicorn[standard]>=0.27.0
+pydantic>=2.5.0
+python-multipart
+requests
+pillow
+numpy
+x402>=0.1.0
+eth-account>=0.10.0
+httpx>=0.26.0
